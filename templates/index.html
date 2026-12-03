@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Multi-Domain AI Assistant</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <script src="/static/script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar" id="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">AI</div>
+
+                <div>
+                    <h2>AI Assistant</h2>
+                    <p>Multi-Domain Chatbot</p>
+                </div>
+            </div>
+
+            <button id="new-chat-btn" class="new-chat-btn">
+                + New Chat
+            </button>
+
+            <div class="sidebar-heading">
+                AVAILABLE ASSISTANTS
+            </div>
+
+            <nav id="bot-list" class="bot-list">
+                <p>Loading assistants...</p>
+            </nav>
+
+            <div class="sidebar-footer">
+                <span class="status-dot"></span>
+                Powered by Groq Cloud
+            </div>
+
+        </aside>
+
+
+        <!-- Main chat area -->
+
+        <main class="main-content">
+
+            <header class="chat-header">
+
+                <button id="menu-btn"
+                        class="menu-btn"
+                        aria-label="Toggle sidebar">
+                    ☰
+                </button>
+
+                <div>
+                    <h2 id="active-bot-name">
+                        AI Assistant
+                    </h2>
+
+                    <p id="active-bot-description">
+                        Select an assistant to begin
+                    </p>
+                </div>
+
+                <span class="online-badge">
+                    AI Chat
+                </span>
+
+            </header>
+
+
+            <!-- Chat messages -->
+
+            <section id="chat-messages"
+                     class="chat-messages"
+                     role="log"
+                     aria-live="polite">
+
+                <div class="welcome-screen">
+
+                    <div class="welcome-icon">AI</div>
+
+                    <h1>How can I help you?</h1>
+
+                    <p>
+                        Select an assistant and start
+                        a conversation.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- Message input -->
+
+            <footer class="composer-area">
+
+                <form id="chat-form" class="chat-form">
+
+                    <textarea
+                        id="message-input"
+                        placeholder="Type your message..."
+                        rows="1"
+                        maxlength="2000"
+                        aria-label="Your message"
+                        required
+                    ></textarea>
+
+                    <button
+                        id="send-btn"
+                        type="submit"
+                        aria-label="Send message">
+                        ↑
+                    </button>
+
+                </form>
+
+                <div class="chat-info">
+
+                    <span id="token-info">
+                        Tokens: 0
+                    </span>
+
+                    <span>
+                        AI-generated responses may contain errors.
+                    </span>
+
+                </div>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>
